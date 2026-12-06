@@ -26,3 +26,10 @@ End-to-end analysis of the Brazilian Olist e-commerce dataset (about 100k orders
 ## How to reproduce
 1. Download the dataset from Kaggle into `data/raw/`
 2. Run `01_load_and_clean.ipynb`, then `02_sql_analysis.ipynb`
+
+   
+## Charts
+![Top categories](chart1_top_categories.png)
+![Late by state](chart2_late_by_state.png)
+![Reviews](chart3_reviews_late_vs_ontime.png)
+![RFM](chart4_rfm_segments.png)
