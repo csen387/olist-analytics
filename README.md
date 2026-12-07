@@ -33,3 +33,12 @@ End-to-end analysis of the Brazilian Olist e-commerce dataset (about 100k orders
 ![Late by state](chart2_late_by_state.png)
 ![Reviews](chart3_reviews_late_vs_ontime.png)
 ![RFM](chart4_rfm_segments.png)
+
+
+
+## Dashboard
+![Sales](dash1_sales.png)
+![Delivery](dash2_delivery.png)
+![Customers](dash3_customers.png)
+
+Live dashboard: https://public.tableau.com/views/olist-analytics/1Sales
